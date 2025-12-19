@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navegador Pro + Busca Integrada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="sidebar" class="sidebar">
+  <h2>Menu</h2>
+  <ul>
+    <li onclick="openHome()">🏠 Nova Guia</li>
+    <li onclick="openHistory()">📜 Histórico</li>
+    <li onclick="openFavs()">⭐ Favoritos</li>
+    <li onclick="openDownloads()">⬇️ Downloads</li>
+  </ul>
+</div>
+
+<div class="top-bar">
+  <div id="menu-btn" class="menu-icon">
+    <div></div><div></div><div></div>
+  </div>
+  <div id="tabs" class="tabs"></div>
+  <button onclick="newTab()" class="new-tab">＋</button>
+</div>
+
+<div class="address-bar">
+  <input id="search" type="text" placeholder="Pesquisar (DuckDuckGo) ou digitar URL...">
+  <button id="go">Buscar / Ir</button>
+</div>
+
+<div id="content-area" class="content">
+  <!-- Conteúdo das abas vai aparecer aqui -->
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
